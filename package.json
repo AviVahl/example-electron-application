@@ -19,7 +19,7 @@
   "devDependencies": {
     "@heroicons/react": "^2.2.0",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/react": "^19.3.1",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "electron": "^45.5.0",
     "electron-builder": "^27.0.0-alpha.15",
