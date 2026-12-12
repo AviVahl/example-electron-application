@@ -25,7 +25,7 @@
     "electron-builder": "^27.0.0-alpha.17",
     "esbuild": "^0.28.2",
     "playwright": "^1.66.0",
-    "postcss": "^8.5.34",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "react": "^19.3.1",
